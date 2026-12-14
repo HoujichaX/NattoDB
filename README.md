@@ -1,0 +1,1 @@
+# NattoDB (connectivity test)

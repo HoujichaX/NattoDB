@@ -2,7 +2,7 @@
 
 日本語版: [03_設計書.md](../03_設計書.md)
 
-Dec 12, 2026 · @toru
+Dec 12, 2026
 
 **How to read this.** Chapters 1–11 are the design and evaluation of the old prototypes (pii_sep and nattodb). The core rebuilt from scratch (natto_core) is summarized in Chapter 12. The old prototype's ledger, offsetting, semantic defense, and so on have not been carried over into the rebuilt core (12.6). All numbers are placeholders; all data is fictional.
 
